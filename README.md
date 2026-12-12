@@ -45,13 +45,9 @@ Currently:
 ---
 
 ## 🚀 Project
-
-(1) FCI Shed Incharge AI — AnnaDarpan Warehouse Intelligence
-    [https://github.com/bhavesh2418/fci-warehouse-ai]
-(2) End-to-End Supply Chain & Logistics Analytics in Power BI
-[https://github.com/bhavesh2418/SwiftRoute-Logistics-Dashboard]
-(3) Supply Chain Analysis and Revenue Prediction
-    [https://github.com/bhavesh2418/Supply-Chain-Analysis-and-Prediction]
+   • FCI Shed Incharge AI — [https://github.com/bhavesh2418/fci-warehouse-ai].
+   • End-to-End Supply Chain & Logistics Analytics in Power BI: [https://github.com/bhavesh2418/SwiftRoute-Logistics-Dashboard].
+   • Supply Chain Analysis and Revenue Prediction: [https://github.com/bhavesh2418/Supply-Chain-Analysis-and-Prediction].
 
 ---
 
