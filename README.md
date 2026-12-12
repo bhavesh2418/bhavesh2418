@@ -1,47 +1,58 @@
-# Hi, I'm Bhavesh  Makwana👋  
-Warehouse and Supply Chain Professional
+# Hi, I'm Bhavesh Makwana 👋
 
-CORE SKILLS
-SAP EWM: Implementation; EWM–ERP integration (MM, PP, QM); process documentation; functional testing; end-to-end cycle; vendor and customer returns framework; wave management; PPF actions; kitting; slotting; cross-docking; batch management; intra-warehouse movements
+### Warehouse & Supply Chain Professional | SAP EWM Certified | Warehouse Digitalisation & Data Analytics
 
-Warehouse Operations: Inbound and outbound deliveries; goods receipt; put-away; picking; goods issue; storage and staging coordination; stock accounting; physical inventory
+## 💼 CORE SKILLS
 
-IT & Data: SQL, Python, Power BI, Advanced Excel, use of AI tools
+**SAP EWM & Warehouse Management:**  
+SAP EWM implementation concepts; EWM–ERP integration (MM, PP, QM); end-to-end warehouse processes; process documentation; functional testing; error analysis; vendor and customer returns; wave management; PPF actions; kitting; slotting; cross-docking; batch management; intra-warehouse movements.
+
+**Warehouse & Supply Chain Operations:**  
+Inbound and outbound deliveries; goods receipt; put-away; picking; goods issue; internal warehouse movements; storage and staging coordination; inventory management; stock accounting; stock reconciliation; physical inventory.
+
+**IT, Data Analytics & AI:**  
+SQL | Python | Power BI | Advanced Excel | AI Tools | Data Analysis | Dashboard Development | Process Automation.
 
 ---
 
-## 🧑‍💻 About Me
-Warehouse Management Professional with 7 years of hands-on experience at the Food Corporation of India (FCI), one of India's largest public-sector organisations responsible for large-scale foodgrain procurement, storage, transportation and distribution, supporting national food security.
+## 🧑‍💻 ABOUT ME
 
+Warehouse and Supply Chain Professional with 15+ years of experience at the **Food Corporation of India (FCI)**, one of India's largest public-sector organisations responsible for large-scale foodgrain procurement, storage, transportation and distribution, supporting national food security.
 
+Bringing 7+ years of hands-on warehouse and depot management experience, combined with SAP EWM certification, Warehouse Management System (WMS) implementation exposure, and an understanding of enterprise warehouse processes.
 
-• 𝗪𝗮𝗿𝗲𝗵𝗼𝘂𝘀𝗲 𝗢𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻𝘀: Experience in end-to-end inbound, outbound and internal warehouse operations, inventory management, stock reconciliation and process optimisation.
+**Key Experience & Expertise**
 
+- **Warehouse Operations:** Hands-on experience in end-to-end inbound, outbound and internal warehouse operations, inventory management, stock reconciliation, storage management and operational process optimisation.
 
+- **WMS Implementation & System Support:** Participated in FCI's Warehouse Management System (WMS) rollout, supporting system integration, coordinating field-level operational issues with the implementation team and facilitating IT issue resolution.
 
-• 𝗪𝗠𝗦 𝗜𝗺𝗽𝗹𝗲𝗺𝗲𝗻𝘁𝗮𝘁𝗶𝗼𝗻 & 𝗦𝘂𝗽𝗽𝗼𝗿𝘁: Participated in FCI's Warehouse Management System (WMS) rollout, supporting system integration, coordinating field-level issues with the implementation team and facilitating IT issue resolution.
+- **Process Improvement & Digitalisation:** Analyse physical warehouse operations and system workflows to identify optimisation opportunities, support change management and improve operational efficiency through digital solutions.
 
+- **SAP EWM:** SAP Certified – SAP S/4HANA Cloud Private Edition – Extended Warehouse Management (November 2026). Knowledge of end-to-end EWM processes, warehouse execution, process configuration concepts, error analysis and functional testing.
 
+- **SAP Logistics & Enterprise Systems:** Knowledge of SAP Transportation Management (TM), Material Flow System (MFS), Management Information Systems (MIS) and warehouse digitalisation.
 
-• 𝗣𝗿𝗼𝗰𝗲𝘀𝘀 𝗜𝗺𝗽𝗿𝗼𝘃𝗲𝗺𝗲𝗻𝘁: Analyse physical warehouse operations and system processes to identify optimisation opportunities, support change management and drive continuous process improvements.
+---
 
+## 🎯 CAREER FOCUS
 
+Focused on building a career in SAP Logistics and Supply Chain Digitalisation, leveraging practical warehouse operations experience and SAP EWM knowledge.
 
-• 𝗦𝗔𝗣 𝗘𝗪𝗠: SAP Certified – SAP S/4HANA Cloud Private Edition – Extended Warehouse Management (November 2026), with practical experience in end-to-end EWM processes, error analysis and functional testing.
+**Areas of Interest:**
+- SAP Extended Warehouse Management (EWM)
+- SAP Transportation Management (TM)
+- SAP EWM–ERP Integration
+- Warehouse Management Systems (WMS)
+- Material Flow Systems (MFS)
+- Supply Chain Process Improvement
+- Warehouse Digital Transformation
 
-
-
-• 𝗦𝗔𝗣 𝗟𝗼𝗴𝗶𝘀𝘁𝗶𝗰𝘀 & 𝗗𝗶𝗴𝗶𝘁𝗮𝗹𝗶𝘀𝗮𝘁𝗶𝗼𝗻: Knowledge of SAP Transportation Management (TM), Material Flow System (MFS), Management Information Systems (MIS) and warehouse digitalisation.
-
-
-
-𝗖𝗮𝗿𝗲𝗲𝗿 𝗙𝗼𝗰𝘂𝘀: SAP EWM, SAP TM, warehouse management systems, MFS and supply chain process improvement. Open to opportunities in SAP Logistics and Warehouse Management.
-
-Currently:
-✅ as Warehouse Manager in FCI.  
-✅ Managing workflows and Warehouse operations.  
-✅ Stock reconciliation and process optimisation
-
+**Currently Working As:**
+- Warehouse management professional at Food Corporation of India (FCI).
+- Managing warehouse workflows and operational activities.
+- Coordinating inventory control, stock reconciliation and process optimisation.
+- Exploring SAP EWM, logistics digitalisation and data-driven warehouse solutions.
 ---
 
 ## 🚀 Featured Projects
@@ -53,6 +64,7 @@ Currently:
 ---
 
 ## 🔗 Connect
-LinkedIn:[  https://www.linkedin.com/in/bhavesh-makwana-33a0a72b4/](https://www.linkedin.com/in/bhavesh-makwana-33a0a72b4/)
+
+[LinkedIn – Bhavesh Makwana](https://www.linkedin.com/in/bhavesh-makwana-33a0a72b4/)
  
 
