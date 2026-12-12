@@ -1,9 +1,12 @@
 # Hi, I'm Bhavesh  Makwana👋  
+Warehouse and Supply Chain Professional
 
-🔹 Python | SQL | Pandas | NumPy  
-🔹 Machine Learning | Deep Learning  
-🔹 Power BI | Data Visualization  
-🔹 AI tools  
+CORE SKILLS
+SAP EWM: Implementation; EWM–ERP integration (MM, PP, QM); process documentation; functional testing; end-to-end cycle; vendor and customer returns framework; wave management; PPF actions; kitting; slotting; cross-docking; batch management; intra-warehouse movements
+
+Warehouse Operations: Inbound and outbound deliveries; goods receipt; put-away; picking; goods issue; storage and staging coordination; stock accounting; physical inventory
+
+IT & Data: SQL, Python, Power BI, Advanced Excel, use of AI tools
 
 ---
 
@@ -43,9 +46,12 @@ Currently:
 
 ## 🚀 Project
 
-FCI Shed Incharge AI — AnnaDarpan Warehouse Intelligence
-[https://github.com/bhavesh2418/fci-warehouse-ai]
----
+(1) FCI Shed Incharge AI — AnnaDarpan Warehouse Intelligence
+    [https://github.com/bhavesh2418/fci-warehouse-ai]
+(2) End-to-End Supply Chain & Logistics Analytics in Power BI
+[https://github.com/bhavesh2418/SwiftRoute-Logistics-Dashboard]
+(3) Supply Chain Analysis and Revenue Prediction
+    [https://github.com/bhavesh2418/Supply-Chain-Analysis-and-Prediction]
 
 ---
 
